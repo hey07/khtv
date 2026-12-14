@@ -37,7 +37,7 @@ https://stream.pdtvhd.com/LiveApp/streams/Townfullhd.m3u8
 #EXTINF:-1 tvg-id="CTN.kh" group-title="CTN Group",CTN HD (pdtvhd)
 https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8
 #EXTINF:-1 tvg-id="MyTV.kh" group-title="CTN Group",MYTV (Cootel)
-http://tv.cootel.com.kh:8077/streams/d/MyTV/playlist.m3u8
+https://ip.pdtvhd.com/live/streams/mytv.m3u8
 #EXTINF:-1 group-title="News",SBM News
 https://restream.pdtvhd.com/memfs/a36ec7de-0eb3-45e2-b1d0-be6dae9338fb.m3u8
 #EXTINF:-1 group-title="ប៉ុស្តិ៍ខ្មែរ",Khmer Movie
@@ -71,7 +71,7 @@ https://live.kh.malimarcdn.com/live/tvk.stream/chunklist.m3u8
 #EXTINF:-1 group-title="New" tvg-id="EACNewsTV.kh@SD",EAC News TV
 https://live.eac-news.com/LiveApp/streams/eacnews.m3u8
 #EXTINF:-1 group-title="New" tvg-id="NTV.kh@SD",NTV
-http://43.252.18.195:5080/LiveApp/streams/ntvhd.m3u8
+https://cdn.pdtvhd.com/tv360/streams/Ntvhd.m3u8
 #EXTINF:-1 group-title="New" tvg-id="BayonTV.kh@SD",Bayon TV (720p)
 https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
 #EXTINF:-1 group-title="New" tvg-id="EBCLifelongLearning.kh@SD",EBC Lifelong Learning (720p)
@@ -94,3 +94,7 @@ https://live-evg3.tv360.metfone.com.kh/live_hq/13_metfone_film/chunks.m3u8
 https://live.pdtvhd.com/hls/BEINSPORT.m3u8
 #EXTINF:-1 group-title="Sports",PDTV MUTV
 https://live.pdtvhd.com/hls/MUTV.m3u8
+#EXTINF:-1 group-title="New" tvg-logo="https://i.postimg.cc/3Nd17P5P/cnc.jpg",CNC
+https://ip.pdtvhd.com/live/streams/cnctv.m3u8
+#EXTINF:-1 group-title="New" tvg-id="BTVNews.kh@SD",BTV News (1080p)
+https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8
