@@ -31,9 +31,9 @@ https://live.sangkemtv.com/memfs/sangkem.m3u8
 #EXTINF:-1 tvg-id="WikiTV.kh@SD" group-title="New",WIKI TV (720p)
 https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="CTV9.kh@SD" group-title="New",CTV 9
-https://stream.pdtvhd.com/live/streams/ctv9_hd_playlist.m3u8
+https://server.pdtvhd.com/hls/ctv9hd.m3u8
 #EXTINF:-1 tvg-id="TownTV.kh@SD" group-title="New",Town TV
-https://stream.pdtvhd.com/LiveApp/streams/Townfullhd.m3u8
+https://server.pdtvhd.com/hls/Townfullhd.m3u8
 #EXTINF:-1 tvg-id="CTN.kh" group-title="CTN Group",CTN HD (pdtvhd)
 https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8
 #EXTINF:-1 tvg-id="MyTV.kh" group-title="CTN Group",MYTV (Cootel)
@@ -81,7 +81,7 @@ https://ip.pdtvhd.com/live/streams/SastraFilm.m3u8
 #EXTINF:-1 group-title="New" tvg-id="TV5Cambodia.kh@SD",TV5 Cambodia
 https://stream.pdtvhd.com/live/streams/ctv5.m3u8
 #EXTINF:-1 tvg-id="ApsaraTV.kh" group-title="ប៉ុស្តិ៍ខ្មែរ",Apsara TV (pdtvhd)
-https://stream.pdtvhd.com/live/streams/Apsara.m3u8
+https://server.pdtvhd.com/hls/Apsara.m3u8
 #EXTINF:-1 group-title="ប៉ុស្តិ៍ខ្មែរ",MoINFO
 https://ip.pdtvhd.com/live/streams/Moinfo.m3u8
 #EXTINF:-1 group-title="ប៉ុស្តិ៍ខ្មែរ",MOI TV
